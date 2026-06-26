@@ -2,10 +2,15 @@
 
 [![Fiverr](https://img.shields.io/badge/Hire%20Me-Fiverr-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/dzisena)
 [![GitHub](https://img.shields.io/badge/GitHub-Dzisena-black?logo=github)](https://github.com/Dzisena)
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/aiogram-3.x-blue)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-red)
+![Docker](https://img.shields.io/badge/Docker-ready-blue?logo=docker)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 > A clean Telegram-based order management bot for small businesses.
 
-Telegram OrderFlow Bot lets customers create orders, view their own order
+Telegram OrderPilot Bot lets customers create orders, view their own order
 history, and receive status updates directly in Telegram. Administrators can
 review recent orders, open order details, and move each order through a simple
 workflow from New to In Progress to Completed.
