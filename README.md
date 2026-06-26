@@ -1,4 +1,7 @@
-# Telegram OrderFlow Bot
+# OrderPilot – Telegram Order Management Bot
+
+[![Fiverr](https://img.shields.io/badge/Hire%20Me-Fiverr-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/dzisena)
+[![GitHub](https://img.shields.io/badge/GitHub-Dzisena-black?logo=github)](https://github.com/Dzisena)
 
 > A clean Telegram-based order management bot for small businesses.
 
