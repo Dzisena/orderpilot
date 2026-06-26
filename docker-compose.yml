@@ -1,0 +1,20 @@
+services:
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: telegram-orderflow-bot
+    environment:
+      BOT_TOKEN: ${BOT_TOKEN}
+      ADMIN_IDS: ${ADMIN_IDS:-}
+      DATABASE_URL: ${DATABASE_URL:-sqlite+aiosqlite:///orders.db}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - bot_data:/data
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 20s
+
+volumes:
+  bot_data:
+    name: telegram-orderflow-bot-data
